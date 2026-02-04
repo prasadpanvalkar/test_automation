@@ -1,0 +1,4 @@
+**/selenium_profile/
+**/__pycache__/
+**/.env
+*.pyc
